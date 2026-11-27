@@ -1,15 +1,13 @@
 import matplotlib.pyplot as plt
 import streamlit as st
-def plot_clusters(data):
-  
+def create_cluster_plot(data):
   st.subheader("Customer Segmentation using K-Means")
-  #Create figure
   fig,ax=plt.subplots(figsize=(10,6))
   clusters=sorted(data["Cluster"].unique())
   for c in clusters:
     cluster_data=data[data["Cluster"]==c]
     ax.scatter(cluster_data["Annual Income (k$)"],
-               cluster_data["spending Score (1-100)"],
+               cluster_data["Spending Score (1-100)"],
                label=f"cluster{c}",
                s=80,
                alpha=0.7
