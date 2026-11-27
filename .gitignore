@@ -1,0 +1,29 @@
+#Purpose
+This file prevents unnecessary files,tempory files, and sensitive
+information from being upload to GitHub.
+
+#Python cache files
+__pycache__/
+*.py[cod]
+
+#Virtual environment 
+venv/
+.venv/
+env/
+
+#Jupitor environment
+.ipynb_checkpoints/
+
+#Environment varaibles and secrets
+.env
+
+#IDE settings
+.vscode/
+.idea/
+
+#Operating system files
+.DS_Store
+Thumbs.db
+
+#Temporary files
+*.log
