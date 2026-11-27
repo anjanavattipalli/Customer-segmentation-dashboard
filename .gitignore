@@ -1,6 +1,3 @@
-#Purpose
-This file prevents unnecessary files,tempory files, and sensitive
-information from being upload to GitHub.
 
 #Python cache files
 __pycache__/
