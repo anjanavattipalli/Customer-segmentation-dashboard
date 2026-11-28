@@ -2,7 +2,7 @@
 import streamlit as st
 import pandas as pd
 from clustering import perform_clustering
-from visualization import create_cluster_pl
+from visualization import create_cluster_plot
 st.set_page_config(
     page_title="Customer Segmentation Dashboard",
     layout="wide"
@@ -57,7 +57,7 @@ def prepare_data(data):
         )
         st.stop()
 
-    return 
+    return data
 # OPTION 1: CSV FILE
 
 if input_method == "Upload CSV File":
