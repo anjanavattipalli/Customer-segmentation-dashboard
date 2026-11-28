@@ -157,7 +157,6 @@ else:
         "Adjust the sliders to enter a customer's "
         "annual income and spending score."
     )
-
     # Load reference dataset
     try:
         data = pd.read_csv("customers.csv")
@@ -170,13 +169,11 @@ else:
         st.stop()
 
     data = prepare_data(data)
-
     # Train K-Means on reference dataset
     clustered_data, scaler, model = perform_clustering(
         data,
         n_clusters=5
     )
-
     # Income slider
     income = st.slider(
         "Annual Income (k$)",
@@ -184,7 +181,6 @@ else:
         max_value=float(data[income_col].max()),
         value=float(data[income_col].median())
     )
-
     # Spending score slider
     spending = st.slider(
         "Spending Score (1-100)",
@@ -192,7 +188,6 @@ else:
         max_value=float(data[spending_col].max()),
         value=float(data[spending_col].median())
     )
-
     # Predict customer group
     new_customer = pd.DataFrame(
         [[income, spending]],
@@ -224,12 +219,10 @@ else:
     st.success(
         f"This customer belongs to Cluster {predicted_cluster}."
     )
-
     # Display reference customer groups
     st.subheader("Customer Groups")
 
     create_cluster_plot(clustered_data)
-
     # Show the selected cluster's average details
     selected_group = clustered_data[
         clustered_data["Cluster"] == predicted_cluster
@@ -246,8 +239,6 @@ else:
         "Average Spending Score:",
         round(selected_group[spending_col].mean(), 2)
     )
-
-
 # Footer
 st.divider()
 
