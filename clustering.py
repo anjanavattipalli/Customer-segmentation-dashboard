@@ -8,5 +8,5 @@ def perform_clustering(data,n_clusters=5):
   model=KMeans(n_clusters=n_clusters,random_state=28,n_init=10)
   data=data.copy()
   data["Cluster"]=model.fit_predict(scaled_data)
-  return data
+  return data,scaler,model
   
