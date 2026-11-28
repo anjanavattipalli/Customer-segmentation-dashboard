@@ -55,20 +55,31 @@ if data is not None:
         )
 
         st.stop()
+        #using uploaded csv file
+
 if input_method == "Upload CSV":
+
     st.header("Customer Segmentation")
-    if uploaded_file is None:
-        st.info("Please upload a customer CSV file using the sidebar.")
+
+    if data is None:
+        st.info(
+            "Please upload a customer CSV file "
+            "or add customers.csv to the project folder."
+        )
+
     else:
-        if data is not None:
-            clustered_data, scaler, model = perform_clustering(
-                data,
-                n_clusters=5
-            )
-            st.success("Customer segmentation completed!")
-            create_cluster_plot(clustered_data)
-            st.subheader("Segmented Customer Data")
-            st.dataframe(clustered_data)
+        clustered_data, scaler, model = perform_clustering(
+            data,
+            n_clusters=5
+        )
+
+        st.success("Customer segmentation completed!")
+
+        create_cluster_plot(clustered_data)
+
+        st.subheader("Segmented Customer Data")
+        st.dataframe(clustered_data)
+
 elif input_method == "Enter Customer Details":
     st.header("Enter Customer Details")
     st.write(
