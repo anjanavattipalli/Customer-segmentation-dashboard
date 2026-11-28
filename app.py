@@ -74,6 +74,11 @@ if input_method == "Upload CSV":
         )
 
         st.success("Customer segmentation completed!")
+        st.write("cluster 0 - Low income Low spending")
+        st.write("Cluster 1- Low income high spending ")
+        st.write("Cluster 2-Average Income, Average Spending")
+        st.write("Cluster 3- High Income Low Spending")
+        st.write("Cluster 4-High income High spending")
 
         create_cluster_plot(clustered_data)
 
