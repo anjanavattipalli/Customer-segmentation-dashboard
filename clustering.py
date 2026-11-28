@@ -1,6 +1,6 @@
 import pandas as pd
 from sklearn.cluster import KMeans
-from sklearn.preprocessing import
+from sklearn.preprocessing import StandardScaler
 def perform_clustering(data,n_clusters=5):
   features=data[["Annual Income","Spending Score"]]
   scaler=StandardScaler()
