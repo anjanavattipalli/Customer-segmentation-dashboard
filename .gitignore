@@ -11,7 +11,7 @@ env/
 #Jupitor environment
 .ipynb_checkpoints/
 
-#Environment varaibles and secrets
+#Environment varaibles and secrets 
 .env
 
 #IDE settings

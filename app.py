@@ -14,7 +14,7 @@ st.set_page_config(
     layout="wide"
 )
 # Dashboard title
-st.title("Customer Segmentation & Persona Dashboard")
+st.title("Customer Segmentation & Persona Dashboard") 
 st.write(
     "Explore customer groups based on annual income "
     "and spending score using K-Means clustering."

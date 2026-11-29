@@ -14,7 +14,7 @@ To identify different customer groups using the K-means clustering algorithm.
 - Matplotlib
 ## **Features**
 - A user can:
-  -  Upload customer data using CSV files.
+  -  Upload customer data using CSV files. 
   -  Adjust annual income and spending score using sliders.
 -  Identify different customer segments.
 -  Visualize customer groups using graphs.
