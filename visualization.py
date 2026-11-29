@@ -13,7 +13,7 @@ def create_cluster_plot(data):
                alpha=0.7
               )
   
-    ax.set_title("Customer Segmentation using K-means",fontsize=16)
+    ax.set_title("Customer Segmentation using K-means",fontsize=16) 
     ax.set_xlabel("Annual Income (k$)",fontsize=12)
     ax.set_ylabel("Spending Score (1-100)",fontsize=12)
     ax.legend(title="Customer groups")
